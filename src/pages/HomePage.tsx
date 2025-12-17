@@ -84,7 +84,7 @@ export const HomePage = () => {
             />
 
             <section className='mt-8 md:mt-12'>
-                <div className="w-full h-[300px] md:h-[400px] bg-gray-800 rounded-lg overflow-hidden border border-gray-700 flex flex-col items-center justify-center space-y-4">
+                <div className="w-full h-[300px] md:h-[400px] bg-gray-800 overflow-hidden border border-gray-700 flex flex-col items-center justify-center space-y-4">
                     <div className='text-center'> 
                         <MapPin size={50} color='#F5F5DC'/>
                     </div>

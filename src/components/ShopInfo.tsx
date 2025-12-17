@@ -14,7 +14,7 @@ export const ShopInfo = ({ details }: ShopArray) => {
     return (
         <section className='p-4'>
             <div className='max-w-7xl mx-auto'>
-                <h3 className='text-xl md:text-4xl text-text-dark font-bold px-4 mb-6 md:mb-8'>Visit Us</h3>
+                <h3 className='text-xl md:text-4xl text-text-dark font-bold pl-4 mb-6 md:mb-8'>Visit Us</h3>
                 <div className='space-y-6 md:grid md:grid-cols-2 md:space-y-10 lg:grid-cols-4'>
                     {details.map((detail, index) => {
                         const IconComponent = detail.icon;
